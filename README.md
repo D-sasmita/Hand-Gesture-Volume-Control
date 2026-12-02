@@ -2,11 +2,7 @@
  
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=640&lines=Control+your+Mac%27s+volume+with+your+hand;Pinch+to+lower.+Spread+to+raise.;Real-time+tracking+with+OpenCV+%2B+MediaPipe" alt="Typing animation" />
 <br/>
-🖐️ Hand Gesture Volume Control
- 
-### *Pinch to lower. Spread to raise.*
- 
-Control your **macOS system volume** in real time using hand gestures and computer vision.
+
 <p align="left"> <img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" /> <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white" alt="MediaPipe" /> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" /> <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="macOS" /> <img src="https://img.shields.io/badge/AppleScript-999999?style=for-the-badge&logo=apple&logoColor=white" alt="AppleScript" /> </p>
 
 ## Features
