@@ -1,6 +1,5 @@
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:06B6D4&height=180&section=header&text=Hand%20Gesture%20Volume%20Control&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Control%20your%20Mac%27s%20volume%20with%20nothing%20but%20your%20hand&descSize=16&descAlignY=60" alt="Hand Gesture Volume Control" />
-# 🖐️ Hand Gesture Volume Control
+
+🖐️ Hand Gesture Volume Control
  
 ### *Pinch to lower. Spread to raise.*
  
