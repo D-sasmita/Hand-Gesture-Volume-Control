@@ -1,8 +1,10 @@
-🖐️ Hand Gesture Volume Control
-
-Control your macOS system volume in real time with nothing but your hand.
-
-This application uses OpenCV and MediaPipe to detect hand landmarks, track fingertip positions, and translate the distance between your thumb and index finger into system volume levels.
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:06B6D4&height=180&section=header&text=Hand%20Gesture%20Volume%20Control&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Control%20your%20Mac%27s%20volume%20with%20nothing%20but%20your%20hand&descSize=16&descAlignY=60" alt="Hand Gesture Volume Control" />
+# 🖐️ Hand Gesture Volume Control
+ 
+### *Pinch to lower. Spread to raise.*
+ 
+Control your **macOS system volume** in real time using hand gestures and computer vision.
 <p align="left"> <img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" /> <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white" alt="MediaPipe" /> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" /> <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="macOS" /> <img src="https://img.shields.io/badge/AppleScript-999999?style=for-the-badge&logo=apple&logoColor=white" alt="AppleScript" /> </p>
 
 ## Features
