@@ -1,4 +1,7 @@
-
+<h1>🖐️ Hand Gesture Volume Control</h1>
+ 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=640&lines=Control+your+Mac%27s+volume+with+your+hand;Pinch+to+lower.+Spread+to+raise.;Real-time+tracking+with+OpenCV+%2B+MediaPipe" alt="Typing animation" />
+<br/>
 🖐️ Hand Gesture Volume Control
  
 ### *Pinch to lower. Spread to raise.*
